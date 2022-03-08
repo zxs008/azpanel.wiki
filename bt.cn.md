@@ -10,12 +10,19 @@ thinkphp
 复制如下命令，然后在 ssh 页面右键粘贴执行
 
 yum -y install git
+
 apt-get -y install git
+
 cp database/azure.sql /www/backup/database
+
 cp database/config.sql /www/backup/database
+
 git clone https://github.com/azpanel/azpanel.git .
+
 chmod 755 -R *
+
 chown www -R *
+
 composer install
 
 填写数据库名称，然后复制生成的密码
